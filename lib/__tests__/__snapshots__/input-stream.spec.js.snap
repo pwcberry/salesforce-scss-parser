@@ -1,7 +1,7 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
-exports[`#position defaults the position to 0 1`] = `
-Object {
+exports[`#position > defaults the position to 0 1`] = `
+{
   "column": 0,
   "cursor": 0,
   "line": 1,
@@ -9,7 +9,7 @@ Object {
 `;
 
 exports[`returns an new InputStream 1`] = `
-Object {
+{
   "eof": [Function],
   "err": [Function],
   "next": [Function],

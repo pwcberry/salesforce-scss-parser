@@ -1,57 +1,57 @@
-// Jest Snapshot v1, https://goo.gl/fbAQLP
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
 
 exports[`parse 1`] = `
-Object {
+{
   "next": undefined,
   "start": undefined,
   "type": "stylesheet",
-  "value": Array [
-    Object {
-      "next": Object {
+  "value": [
+    {
+      "next": {
         "column": 23,
         "cursor": 23,
         "line": 1,
       },
-      "start": Object {
+      "start": {
         "column": 0,
         "cursor": 0,
         "line": 1,
       },
       "type": "rule",
-      "value": Array [
-        Object {
-          "next": Object {
+      "value": [
+        {
+          "next": {
             "column": 3,
             "cursor": 3,
             "line": 1,
           },
-          "start": Object {
+          "start": {
             "column": 0,
             "cursor": 0,
             "line": 1,
           },
           "type": "selector",
-          "value": Array [
-            Object {
-              "next": Object {
+          "value": [
+            {
+              "next": {
                 "column": 2,
                 "cursor": 2,
                 "line": 1,
               },
-              "start": Object {
+              "start": {
                 "column": 0,
                 "cursor": 0,
                 "line": 1,
               },
               "type": "class",
-              "value": Array [
-                Object {
-                  "next": Object {
+              "value": [
+                {
+                  "next": {
                     "column": 2,
                     "cursor": 2,
                     "line": 1,
                   },
-                  "start": Object {
+                  "start": {
                     "column": 1,
                     "cursor": 1,
                     "line": 1,
@@ -61,13 +61,13 @@ Object {
                 },
               ],
             },
-            Object {
-              "next": Object {
+            {
+              "next": {
                 "column": 3,
                 "cursor": 3,
                 "line": 1,
               },
-              "start": Object {
+              "start": {
                 "column": 2,
                 "cursor": 2,
                 "line": 1,
@@ -77,26 +77,26 @@ Object {
             },
           ],
         },
-        Object {
-          "next": Object {
+        {
+          "next": {
             "column": 23,
             "cursor": 23,
             "line": 1,
           },
-          "start": Object {
+          "start": {
             "column": 3,
             "cursor": 3,
             "line": 1,
           },
           "type": "block",
-          "value": Array [
-            Object {
-              "next": Object {
+          "value": [
+            {
+              "next": {
                 "column": 5,
                 "cursor": 5,
                 "line": 1,
               },
-              "start": Object {
+              "start": {
                 "column": 4,
                 "cursor": 4,
                 "line": 1,
@@ -104,35 +104,35 @@ Object {
               "type": "space",
               "value": " ",
             },
-            Object {
+            {
               "next": undefined,
-              "start": Object {
+              "start": {
                 "column": 5,
                 "cursor": 5,
                 "line": 1,
               },
               "type": "declaration",
-              "value": Array [
-                Object {
-                  "next": Object {
+              "value": [
+                {
+                  "next": {
                     "column": 15,
                     "cursor": 15,
                     "line": 1,
                   },
-                  "start": Object {
+                  "start": {
                     "column": 5,
                     "cursor": 5,
                     "line": 1,
                   },
                   "type": "property",
-                  "value": Array [
-                    Object {
-                      "next": Object {
+                  "value": [
+                    {
+                      "next": {
                         "column": 15,
                         "cursor": 15,
                         "line": 1,
                       },
-                      "start": Object {
+                      "start": {
                         "column": 5,
                         "cursor": 5,
                         "line": 1,
@@ -142,13 +142,13 @@ Object {
                     },
                   ],
                 },
-                Object {
-                  "next": Object {
+                {
+                  "next": {
                     "column": 16,
                     "cursor": 16,
                     "line": 1,
                   },
-                  "start": Object {
+                  "start": {
                     "column": 15,
                     "cursor": 15,
                     "line": 1,
@@ -156,26 +156,26 @@ Object {
                   "type": "punctuation",
                   "value": ":",
                 },
-                Object {
-                  "next": Object {
+                {
+                  "next": {
                     "column": 20,
                     "cursor": 20,
                     "line": 1,
                   },
-                  "start": Object {
+                  "start": {
                     "column": 16,
                     "cursor": 16,
                     "line": 1,
                   },
                   "type": "value",
-                  "value": Array [
-                    Object {
-                      "next": Object {
+                  "value": [
+                    {
+                      "next": {
                         "column": 17,
                         "cursor": 17,
                         "line": 1,
                       },
-                      "start": Object {
+                      "start": {
                         "column": 16,
                         "cursor": 16,
                         "line": 1,
@@ -183,13 +183,13 @@ Object {
                       "type": "space",
                       "value": " ",
                     },
-                    Object {
-                      "next": Object {
+                    {
+                      "next": {
                         "column": 20,
                         "cursor": 20,
                         "line": 1,
                       },
-                      "start": Object {
+                      "start": {
                         "column": 17,
                         "cursor": 17,
                         "line": 1,
@@ -199,13 +199,13 @@ Object {
                     },
                   ],
                 },
-                Object {
-                  "next": Object {
+                {
+                  "next": {
                     "column": 21,
                     "cursor": 21,
                     "line": 1,
                   },
-                  "start": Object {
+                  "start": {
                     "column": 20,
                     "cursor": 20,
                     "line": 1,
@@ -215,13 +215,13 @@ Object {
                 },
               ],
             },
-            Object {
-              "next": Object {
+            {
+              "next": {
                 "column": 22,
                 "cursor": 22,
                 "line": 1,
               },
-              "start": Object {
+              "start": {
                 "column": 21,
                 "cursor": 21,
                 "line": 1,
