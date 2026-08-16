@@ -1,8 +1,13 @@
 {
   "name": "scss-parser",
-  "version": "1.0.6",
+  "version": "2.0.0",
   "description": "A library to parse/stringify SCSS",
-  "main": "lib/index.js",
+  "type": "module",
+  "exports": {
+    ".": {
+      "import": "./lib/index.js"
+    }
+  },
   "license": "SEE LICENSE IN README",
   "repository": {
     "type": "git",
@@ -12,23 +17,18 @@
     "url": "https://github.com/salesforce-ux/scss-parser/issues"
   },
   "engines": {
-    "node": ">=6.0.0"
+    "node": "^24.0.0"
   },
   "scripts": {
-    "test": "jest",
-    "lint": "standard"
+    "test": "vitest run",
+    "lint": "eslint lib"
   },
   "dependencies": {
     "invariant": "2.2.4",
     "lodash": "4.17.21"
   },
-  "standard": {
-    "ignore": [
-      "node_modules/**/*"
-    ]
-  },
   "devDependencies": {
-    "jest": "^24.9.0",
-    "standard": "^14.3.1"
+    "eslint": "^9.0.0",
+    "vitest": "^3.0.0"
   }
 }
