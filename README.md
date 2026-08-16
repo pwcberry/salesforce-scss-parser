@@ -1,13 +1,15 @@
 # SCSS Parser
 
-[![Build Status][travis-image]][travis-url]
-[![Dependabot Status](https://api.dependabot.com/badges/status?host=github&repo=salesforce-ux/scss-parser)](https://dependabot.com)
+[![CI](https://github.com/salesforce-ux/scss-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/salesforce-ux/scss-parser/actions/workflows/ci.yml)
 [![NPM version][npm-image]][npm-url]
+
+> **v2.0.0 — ESM only.** This package is now a native ES Module and requires **Node 24** or later.
+> Replace `require('scss-parser')` with `import { parse, stringify } from 'scss-parser'`.
 
 ## Getting Started
 
 ```javascript
-let { parse, stringify } = require('scss-parser')
+import { parse, stringify } from 'scss-parser'
 
 // Create an AST from a string of SCSS
 let ast = parse('.hello { color: $red; }')
@@ -22,8 +24,8 @@ let scss = stringify(ast) // .world { color: $red; }
 For an easy way to traverse/modify the generated AST, check out [QueryAST](https://github.com/salesforce-ux/query-ast)
 
 ```javascript
-let { parse, stringify } = require('scss-parser')
-let createQueryWrapper = require('query-ast')
+import { parse, stringify } from 'scss-parser'
+import createQueryWrapper from 'query-ast'
 
 // Create an AST
 let ast = parse('.hello { color: red; } .world { color: blue; }')
@@ -41,7 +43,7 @@ Clone the repository, then:
 
 ```bash
 npm install
-# requires node >= 5.0.0
+# requires Node >= 24
 npm test
 ```
 
@@ -58,6 +60,3 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 
 [npm-url]: https://npmjs.org/package/scss-parser
 [npm-image]: http://img.shields.io/npm/v/scss-parser.svg
-
-[travis-url]: https://travis-ci.org/salesforce-ux/scss-parser
-[travis-image]: https://travis-ci.org/salesforce-ux/scss-parser.svg?branch=master
